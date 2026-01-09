@@ -1,0 +1,58 @@
+{
+  "India": {
+    "By Source": {
+      "Natural": {
+        "Plant/Botanical": {},
+        "Seaweed": {},
+        "Animal": {},
+        "Microbial": {}
+      },
+      "Synthetic": {
+        "Chemically manufactured": {},
+        "Modified functional polymers": {}
+      }
+    },
+    "By Type": {},
+    "By Form": {},
+    "By Function": {},
+    "By Application/End Use": {
+      "Food & Beverage": {
+        "Bakery & Confectionery": {},
+        "Dairy Products": {},
+        "Beverages (non-alcoholic)": {},
+        "Sauces & Dressings": {},
+        "Meat; Poultry & Seafood Products": {},
+        "Snack Foods": {},
+        "Other Processed Foods": {}
+      },
+      "Pharmaceutical": {
+        "Capsule excipients & gelatin shells": {},
+        "Controlled-release agents": {},
+        "Wound care formulations": {},
+        "Tablet binders & stabilizers": {}
+      },
+      "Cosmetics & Personal Care": {
+        "Creams & lotions": {},
+        "Shampoos & conditioners": {},
+        "Face masks & gels": {},
+        "Moisturizers & film-forming products": {}
+      },
+      "Other Industrial Uses": {
+        "Textiles": {},
+        "Adhesives & coatings": {},
+        "Oil & gas drilling fluids": {},
+        "Paper & pulp processing": {}
+      }
+    },
+    "By Distribution Channel": {},
+    "By State": {
+      "India": {
+        "North India": {},
+        "West India": {},
+        "South India": {},
+        "East India": {},
+        "Central India": {}
+      }
+    }
+  }
+}
